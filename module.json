@@ -2,7 +2,7 @@
 	"id": "giria-criacao-aventureiro",
 	"title": "T20 Giria - Criação de Aventureiro",
 	"description": "Assistente passo a passo para criar personagens de Tormenta20 com os compêndios do Giria T20.",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"authors": [
 		{
 			"name": "Cauê",
