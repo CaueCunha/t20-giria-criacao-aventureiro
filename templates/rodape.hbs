@@ -1,0 +1,17 @@
+<footer class="rodape">
+	<div class="mensagens">
+		{{#each erros}}<p class="erro"><i class="fa-solid fa-circle-exclamation"></i> {{this}}</p>{{/each}}
+		{{#each avisos}}<p class="aviso"><i class="fa-solid fa-circle-info"></i> {{this}}</p>{{/each}}
+	</div>
+	<div class="botoes">
+		<button type="button" data-action="recomecar"><i class="fa-solid fa-rotate-left"></i> Recomeçar</button>
+		{{#unless primeira}}<button type="button" data-action="voltar"><i class="fa-solid fa-arrow-left"></i> Voltar</button>{{/unless}}
+		{{#if ultima}}
+		<button type="button" class="principal" data-action="concluir" {{#unless avaliacao.pronto}}disabled{{/unless}} {{#if ocupado}}disabled{{/if}}>
+			<i class="fa-solid fa-check"></i> {{#if ocupado}}Criando...{{else}}Concluir{{/if}}
+		</button>
+		{{else}}
+		<button type="button" class="principal" data-action="proximo">Avançar <i class="fa-solid fa-arrow-right"></i></button>
+		{{/if}}
+	</div>
+</footer>

@@ -1,0 +1,59 @@
+<section class="conteudo duas-colunas raca">
+	<div class="lista">
+		{{#each grupos}}
+		<h3>{{livro}}</h3>
+		<ul>
+			{{#each itens}}
+			<li class="cartao{{#if selecionado}} selecionado{{/if}}" data-action="escolherRaca" data-uuid="{{uuid}}">
+				<img src="{{img}}" alt="">
+				<div><b>{{nome}}</b><small>{{#if modificadores}}{{modificadores}}{{/if}}{{#if dinamico}}{{#if modificadores}}; {{/if}}{{dinamico}}{{/if}}</small></div>
+			</li>
+			{{/each}}
+		</ul>
+		{{/each}}
+	</div>
+	<div class="detalhe">
+		{{#if raca}}
+		<h2>{{raca.nome}}</h2>
+		<p class="fonte">{{raca.fonte}}</p>
+		<div class="descricao">{{{raca.descricao}}}</div>
+
+		{{#if abertas}}
+		<h3>Raças abertas</h3>
+		<p>Ponha cada modificador da raça em um atributo diferente.</p>
+		<div class="grade-atributos">
+			{{#each valoresAbertos}}
+			<label>{{rotulo}}
+				<select name="raca.abertos.{{i}}">
+					<option value="">—</option>
+					{{#each opcoes}}<option value="{{id}}" {{#if selecionado}}selected{{/if}}>{{nome}}</option>{{/each}}
+				</select>
+			</label>
+			{{/each}}
+		</div>
+		{{/if}}
+
+		{{#if alternativas}}
+		<h3>Atributos à escolha</h3>
+		<p>{{descricaoDinamica}}</p>
+		{{#if multiplasAlternativas}}
+		<div class="linha">
+			{{#each alternativas}}
+			<label><input type="radio" name="raca.alternativa" value="{{i}}" {{#if selecionada}}checked{{/if}}> {{rotulo}}</label>
+			{{/each}}
+		</div>
+		{{/if}}
+		<div class="linha">
+			{{#each permitidos}}
+			<label><input type="checkbox" name="raca.atributos.{{id}}" {{#if marcado}}checked{{/if}}> {{nome}}</label>
+			{{/each}}
+		</div>
+		{{/if}}
+
+		<p class="resultado">Modificadores da raça: <b>{{resultado}}</b></p>
+		<p class="nota">Habilidades com escolhas próprias (heranças, perícias, presentes do duende) ficam para a ficha nesta versão.</p>
+		{{else}}
+		<p class="vazio">Escolha uma raça na lista.</p>
+		{{/if}}
+	</div>
+</section>

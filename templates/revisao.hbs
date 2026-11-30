@@ -1,0 +1,23 @@
+<section class="conteudo revisao">
+	<h2>Revisão</h2>
+	<label class="nome">Nome do personagem
+		<input type="text" name="nome" value="{{rascunho.nome}}" placeholder="Ex.: Valéria de Valkaria">
+	</label>
+	<dl class="quadro">
+		<dt>Raça</dt><dd>{{#if raca}}{{raca}}{{else}}—{{/if}}</dd>
+		<dt>Classe</dt><dd>{{#if classe}}{{classe}}{{else}}—{{/if}}</dd>
+		{{#if recursos}}
+		<dt>Pontos de vida</dt><dd>{{recursos.pv}}</dd>
+		<dt>Pontos de mana</dt><dd>{{recursos.pm}}</dd>
+		{{/if}}
+	</dl>
+	<table class="tabela-atributos">
+		<thead><tr><th>Atributo</th><th>Base</th><th>Raça</th><th>Final</th></tr></thead>
+		<tbody>{{#each linhas}}<tr><td>{{nome}}</td><td>{{base}}</td><td>{{racial}}</td><td><b>{{final}}</b></td></tr>{{/each}}</tbody>
+	</table>
+	{{#unless podeCriar}}<p class="erro">Sua conta não pode criar atores neste mundo. Peça ao mestre a permissão "Criar novos atores".</p>{{/unless}}
+	{{#if pendencias.length}}
+	<h3>Falta resolver em outras etapas</h3>
+	<ul class="pendencias">{{#each pendencias}}<li>{{this}}</li>{{/each}}</ul>
+	{{/if}}
+</section>

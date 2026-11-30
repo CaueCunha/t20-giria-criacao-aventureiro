@@ -1,0 +1,9 @@
+<nav class="etapas">
+	{{#each etapas}}
+	<button type="button" class="etapa{{#if ativa}} ativa{{/if}}{{#if pendente}} pendente{{/if}}" data-action="irPara" data-etapa="{{id}}">
+		<span class="numero">{{numero}}</span>
+		<span class="nome">{{nome}}</span>
+		{{#if pendente}}<i class="fa-solid fa-circle-exclamation" data-tooltip="Falta algo nesta etapa"></i>{{/if}}
+	</button>
+	{{/each}}
+</nav>

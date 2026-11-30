@@ -1,0 +1,22 @@
+{
+	"GIRIA_CRIACAO": {
+		"Settings": {
+			"metodoRolagem": {
+				"name": "Permitir atributos por rolagem",
+				"hint": "Além dos pontos, o jogador pode rolar 4d6 e descartar o menor (Tormenta20, p. 17). A rolagem aparece no chat."
+			},
+			"metodosHda": {
+				"name": "Atributos variados (Heróis de Arton)",
+				"hint": "Libera os métodos Clássica, Épica, Valkaria, Khalmyr e Nimb (Heróis de Arton, p. 280)."
+			},
+			"orcamentoPontos": {
+				"name": "Pontos para atributos",
+				"hint": "10 é o padrão. Pontos Variados (Heróis de Arton, p. 281): 5 para campanhas pé no chão, 15 para épicas."
+			},
+			"outrosLivros": {
+				"name": "Raças e classes de outros livros",
+				"hint": "Além do Livro Básico e de Heróis de Arton, mostra Ameaças, Deuses, Atlas e Bestiário de Arton e o Giria Dragão Brasil, se estiver ativo. Raças Abertas é a configuração do próprio sistema Tormenta20."
+			}
+		}
+	}
+}

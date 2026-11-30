@@ -1,0 +1,34 @@
+<section class="conteudo duas-colunas classe">
+	<div class="lista">
+		{{#each grupos}}
+		<h3>{{livro}}</h3>
+		<ul>
+			{{#each itens}}
+			<li class="cartao{{#if selecionado}} selecionado{{/if}}" data-action="escolherClasse" data-uuid="{{uuid}}">
+				<img src="{{img}}" alt="">
+				<div><b>{{nome}}</b><small>PV {{system.pvPorNivel}}/nível · PM {{system.pmPorNivel}}/nível</small></div>
+			</li>
+			{{/each}}
+		</ul>
+		{{/each}}
+	</div>
+	<div class="detalhe">
+		{{#if classe}}
+		<h2>{{classe.nome}}</h2>
+		<p class="fonte">{{classe.fonte}}</p>
+		<div class="descricao">{{{classe.descricao}}}</div>
+		<dl class="quadro">
+			<dt>Pontos de vida</dt><dd>{{classe.system.pvPorNivel}} por nível (4 × no 1º nível) + Constituição</dd>
+			<dt>Pontos de mana</dt><dd>{{classe.system.pmPorNivel}} por nível</dd>
+			<dt>Perícias</dt>
+			<dd>
+				{{#if pericias.fixas}}{{pericias.fixas}}{{/if}}{{#if pericias.alternativas}}{{#if pericias.fixas}}; {{/if}}{{pericias.alternativas}}{{/if}}
+				{{#if pericias.numero}}<br>mais {{pericias.numero}} entre: {{pericias.escolhas}}{{/if}}
+			</dd>
+		</dl>
+		<p class="nota">As habilidades de 1º nível entram na ficha pela progressão do Giria T20. A escolha das perícias chega na próxima versão.</p>
+		{{else}}
+		<p class="vazio">Escolha uma classe na lista.</p>
+		{{/if}}
+	</div>
+</section>

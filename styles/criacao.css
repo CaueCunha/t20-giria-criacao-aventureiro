@@ -1,0 +1,160 @@
+/* T20 Giria - Criação de Aventureiro */
+.giria-criacao .window-content {
+	display: grid;
+	grid-template-columns: 180px 1fr;
+	grid-template-rows: 1fr auto;
+	gap: 0 12px;
+	padding: 0;
+}
+.giria-criacao .etapas {
+	grid-row: 1 / span 2;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 12px 8px;
+	border-right: 1px solid var(--color-border, #7a7971);
+}
+.giria-criacao .etapa {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	text-align: left;
+	justify-content: flex-start;
+}
+.giria-criacao .etapa .numero {
+	display: inline-grid;
+	place-items: center;
+	width: 22px;
+	height: 22px;
+	border-radius: 50%;
+	border: 1px solid currentColor;
+	font-size: 0.8em;
+}
+.giria-criacao .etapa.ativa {
+	background: #6b1d17;
+	color: #fff;
+}
+.giria-criacao .etapa.pendente i {
+	margin-left: auto;
+	color: #c9741a;
+}
+.giria-criacao .conteudo {
+	padding: 12px 12px 0 0;
+	overflow-y: auto;
+	min-height: 0;
+}
+.giria-criacao .duas-colunas {
+	display: grid;
+	grid-template-columns: 260px 1fr;
+	gap: 12px;
+	overflow: hidden;
+}
+.giria-criacao .duas-colunas .lista,
+.giria-criacao .duas-colunas .detalhe {
+	overflow-y: auto;
+	min-height: 0;
+	padding-right: 4px;
+}
+.giria-criacao .lista ul {
+	list-style: none;
+	margin: 0 0 8px;
+	padding: 0;
+}
+.giria-criacao .cartao {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	padding: 4px 6px;
+	border: 1px solid transparent;
+	border-radius: 6px;
+	cursor: pointer;
+}
+.giria-criacao .cartao:hover {
+	border-color: var(--color-border-highlight, #ff6400);
+}
+.giria-criacao .cartao.selecionado {
+	border-color: #6b1d17;
+	background: rgba(107, 29, 23, 0.15);
+}
+.giria-criacao .cartao img {
+	width: 32px;
+	height: 32px;
+	border: none;
+	flex: none;
+}
+.giria-criacao .cartao small {
+	display: block;
+	opacity: 0.8;
+}
+.giria-criacao .grade-atributos {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 8px 12px;
+	margin: 8px 0;
+}
+.giria-criacao .grade-atributos label {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+.giria-criacao .linha {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+	margin: 8px 0;
+}
+.giria-criacao .tabela-atributos {
+	max-width: 420px;
+	margin-top: 12px;
+}
+.giria-criacao .quadro {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 4px 12px;
+}
+.giria-criacao .quadro dt {
+	font-weight: bold;
+}
+.giria-criacao .fonte,
+.giria-criacao .nota {
+	font-size: 0.9em;
+	opacity: 0.8;
+}
+.giria-criacao .revisao .nome {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	max-width: 420px;
+	margin-bottom: 12px;
+}
+.giria-criacao .rodape {
+	grid-column: 2;
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	gap: 12px;
+	padding: 8px 12px 12px 0;
+	border-top: 1px solid var(--color-border, #7a7971);
+}
+.giria-criacao .rodape .mensagens p {
+	margin: 2px 0;
+}
+.giria-criacao .erro {
+	color: #c43c32;
+}
+.giria-criacao .aviso {
+	opacity: 0.85;
+}
+.giria-criacao .botoes {
+	display: flex;
+	gap: 6px;
+	flex: none;
+}
+.giria-criacao .botoes .principal {
+	background: #6b1d17;
+	color: #fff;
+}
+.giria-criacao-abrir {
+	flex: 1 0 100%;
+}

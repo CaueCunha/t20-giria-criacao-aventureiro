@@ -1,0 +1,27 @@
+{
+	"id": "giria-criacao-aventureiro",
+	"title": "T20 Giria - Criação de Aventureiro",
+	"description": "Assistente passo a passo para criar personagens de Tormenta20 com os compêndios do Giria T20.",
+	"version": "0.1.0",
+	"authors": [{ "name": "Cauê", "url": "https://github.com/CaueCunha" }],
+	"compatibility": { "minimum": "14", "verified": "14" },
+	"relationships": {
+		"systems": [{ "id": "tormenta20", "type": "system", "compatibility": { "minimum": "1.6.4" } }],
+		"requires": [
+			{
+				"id": "giria-t20",
+				"type": "module",
+				"reason": "Raças, classes e origens vêm dos compêndios do Giria T20, e a progressão de classe dele cria as habilidades na ficha."
+			}
+		]
+	},
+	"esmodules": ["scripts/main.mjs"],
+	"styles": ["styles/criacao.css"],
+	"languages": [
+		{ "lang": "pt-BR", "name": "Português (Brasil)", "path": "lang/pt-BR.json" },
+		{ "lang": "en", "name": "English", "path": "lang/pt-BR.json" }
+	],
+	"url": "https://github.com/CaueCunha/t20-giria-criacao-aventureiro",
+	"manifest": "https://github.com/CaueCunha/t20-giria-criacao-aventureiro/releases/latest/download/module.json",
+	"download": "https://github.com/CaueCunha/t20-giria-criacao-aventureiro/releases/latest/download/giria-criacao-aventureiro.zip"
+}

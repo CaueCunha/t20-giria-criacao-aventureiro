@@ -1,0 +1,63 @@
+<section class="conteudo atributos">
+	<h2>Atributos</h2>
+	<div class="linha">
+		<label>Método
+			<select name="atributos.metodo">
+				{{#each metodos}}<option value="{{id}}" {{#if selecionado}}selected{{/if}}>{{nome}}</option>{{/each}}
+			</select>
+		</label>
+		<small>{{info.fonte}}</small>
+	</div>
+
+	{{#if pontos}}
+	<p>Todos começam em 0. Você tem <b>{{orcamento}}</b> pontos; custo: +1 = 1, +2 = 2, +3 = 4, +4 = 7. Reduzir para –1 devolve 1 ponto. <b>Restam {{resto}}.</b></p>
+	<div class="grade-atributos">
+		{{#each pontos}}
+		<label>{{nome}}
+			<select name="atributos.pontos.{{id}}">
+				{{#each opcoes}}<option value="{{v}}" {{#if selecionado}}selected{{/if}}>{{rotulo}}</option>{{/each}}
+			</select>
+		</label>
+		{{/each}}
+	</div>
+	{{/if}}
+
+	{{#if distribuir}}
+	{{#if rolavel}}<button type="button" data-action="rolar"><i class="fa-solid fa-dice"></i> {{#if temValores}}Rolar de novo{{else}}Rolar{{/if}}</button>{{/if}}
+	{{#if temValores}}
+	<p>Valores: {{#each valores}}<b>{{rotulo}}</b>{{#unless @last}}, {{/unless}}{{/each}}. Distribua cada um em um atributo.</p>
+	<div class="grade-atributos">
+		{{#each distribuir}}
+		<label>{{nome}}
+			<select name="atributos.atribuicao.{{id}}">
+				<option value="">—</option>
+				{{#each opcoes}}<option value="{{i}}" {{#if selecionado}}selected{{/if}}>{{rotulo}}</option>{{/each}}
+			</select>
+		</label>
+		{{/each}}
+	</div>
+	{{/if}}
+	{{/if}}
+
+	{{#if rolavel}}{{#unless distribuir}}
+	<p>Cada atributo começa em 8. Role 7d6 e ponha cada dado inteiro em um atributo; o total é convertido pela tabela (máximo 4).</p>
+	<button type="button" data-action="rolar"><i class="fa-solid fa-dice"></i> {{#if temValores}}Rolar de novo{{else}}Rolar 7d6{{/if}}</button>
+	{{#if temValores}}
+	<div class="grade-atributos">
+		{{#each dados}}
+		<label>Dado {{valor}}
+			<select name="atributos.dado.{{i}}">
+				<option value="">—</option>
+				{{#each opcoes}}<option value="{{id}}" {{#if selecionado}}selected{{/if}}>{{nome}}</option>{{/each}}
+			</select>
+		</label>
+		{{/each}}
+	</div>
+	{{/if}}
+	{{/unless}}{{/if}}
+
+	<table class="tabela-atributos">
+		<thead><tr><th>Atributo</th><th>Base</th><th>Raça</th><th>Final</th></tr></thead>
+		<tbody>{{#each linhas}}<tr><td>{{nome}}</td><td>{{base}}</td><td>{{racial}}</td><td><b>{{final}}</b></td></tr>{{/each}}</tbody>
+	</table>
+</section>
