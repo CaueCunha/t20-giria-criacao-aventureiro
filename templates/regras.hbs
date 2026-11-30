@@ -1,0 +1,15 @@
+<section class="conteudo regras">
+	<h2>Regras da mesa</h2>
+	<p>O assistente segue os passos do Livro Básico (cap. 1). O mestre escolhe as regras opcionais de Heróis de Arton nas configurações do módulo.</p>
+	<dl class="quadro">
+		<dt>Atributos</dt>
+		<dd>{{#each metodos}}{{nome}} <small>({{fonte}})</small>{{#unless @last}}<br>{{/unless}}{{/each}}</dd>
+		<dt>Pontos para atributos</dt>
+		<dd>{{regras.orcamento}}</dd>
+		<dt>Raças abertas</dt>
+		<dd>{{#if regras.abertas}}Sim: os modificadores da raça vão em qualquer atributo, um por atributo (Heróis de Arton, p. 281).{{else}}Não{{/if}}</dd>
+		<dt>Livros</dt>
+		<dd>{{#each livros}}{{this}}{{#unless @last}}, {{/unless}}{{/each}} <small>({{totalRacas}} raças, {{totalClasses}} classes)</small></dd>
+	</dl>
+	<p class="nota">Nesta versão: atributos, raça e classe no 1º nível. Origem, divindade, perícias, poderes, magias e equipamento chegam nas próximas versões; até lá, complete-os na ficha depois de criar.</p>
+</section>

@@ -1,0 +1,1726 @@
+{
+ "racas": {
+  "Elfo-do-gelo": {
+   "name": "Elfo-do-gelo",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": -1,
+     "int": 0,
+     "sab": 2,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Manotauro": {
+   "name": "Manotauro",
+   "system": {
+    "atributos": {
+     "for": 2,
+     "des": 0,
+     "con": 1,
+     "int": -1,
+     "sab": -1,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Vampiro": {
+   "name": "Vampiro",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": -1,
+     "int": 0,
+     "sab": 0,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "int",
+      "sab"
+     ],
+     "description": "+1 em dois atributos (exceto Constituição e Carisma)"
+    }
+   },
+   "flags": {}
+  },
+  "Lâmia": {
+   "name": "Lâmia",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": -1,
+     "int": 0,
+     "sab": 1,
+     "car": 2
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Salamandra": {
+   "name": "Salamandra",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": 2,
+     "int": 0,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Sátiro": {
+   "name": "Sátiro",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": 0,
+     "int": 0,
+     "sab": -1,
+     "car": 2
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Meio-Elfo": {
+   "name": "Meio-Elfo",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos (exceto Constituição)"
+    }
+   },
+   "flags": {}
+  },
+  "Duende": {
+   "name": "Duende",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos diferentes (mais +1 se a natureza for Animal)"
+    }
+   },
+   "flags": {}
+  },
+  "Eiradaan": {
+   "name": "Eiradaan",
+   "system": {
+    "atributos": {
+     "for": -1,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 2,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Galokk": {
+   "name": "Galokk",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": 0,
+     "con": 1,
+     "int": 0,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em um atributo"
+    }
+   },
+   "flags": {}
+  },
+  "Anão": {
+   "name": "Anão",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": -1,
+     "con": 2,
+     "int": 0,
+     "sab": 1,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Sílfide": {
+   "name": "Sílfide",
+   "system": {
+    "atributos": {
+     "for": -2,
+     "des": 1,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 2
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Hynne": {
+   "name": "Hynne",
+   "system": {
+    "atributos": {
+     "for": -1,
+     "des": 2,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Elfo": {
+   "name": "Elfo",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": -1,
+     "int": 2,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Minotauro": {
+   "name": "Minotauro",
+   "system": {
+    "atributos": {
+     "for": 2,
+     "des": 0,
+     "con": 1,
+     "int": 0,
+     "sab": -1,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Aggelus": {
+   "name": "Aggelus",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 2,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Qareen": {
+   "name": "Qareen",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 1,
+     "sab": -1,
+     "car": 2
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Sereia/Tritão": {
+   "name": "Sereia/Tritão",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em três atributos diferentes"
+    }
+   },
+   "flags": {}
+  },
+  "Humano": {
+   "name": "Humano",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em três atributos diferentes"
+    }
+   },
+   "flags": {}
+  },
+  "Sulfure": {
+   "name": "Sulfure",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 2,
+     "con": 0,
+     "int": 1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Osteon": {
+   "name": "Osteon",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": -1,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em três atributos diferentes (exceto Constituição)"
+    }
+   },
+   "flags": {}
+  },
+  "Kliren": {
+   "name": "Kliren",
+   "system": {
+    "atributos": {
+     "for": -1,
+     "des": 0,
+     "con": 0,
+     "int": 2,
+     "sab": 0,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Golem": {
+   "name": "Golem",
+   "system": {
+    "atributos": {
+     "for": 2,
+     "des": 0,
+     "con": 1,
+     "int": 0,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Trog": {
+   "name": "Trog",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": 0,
+     "con": 2,
+     "int": -1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Medusa": {
+   "name": "Medusa",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 2,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Dahllan": {
+   "name": "Dahllan",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": 0,
+     "int": -1,
+     "sab": 2,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Goblin": {
+   "name": "Goblin",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 2,
+     "con": 0,
+     "int": 1,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Lefou": {
+   "name": "Lefou",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab"
+     ],
+     "description": "+1 em três atributos diferentes (exceto Carisma)"
+    }
+   },
+   "flags": {}
+  },
+  "Pteros": {
+   "name": "Pteros",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": 0,
+     "int": -1,
+     "sab": 2,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Kallyanach": {
+   "name": "Kallyanach",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+2 em um atributo ou +1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Kobolds": {
+   "name": "Kobolds",
+   "system": {
+    "atributos": {
+     "for": -1,
+     "des": 2,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Hiena)": {
+   "name": "Moreau (Hiena)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 1,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Tengu": {
+   "name": "Tengu",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 2,
+     "con": 0,
+     "int": 1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Kaijin": {
+   "name": "Kaijin",
+   "system": {
+    "atributos": {
+     "for": 2,
+     "des": 0,
+     "con": 1,
+     "int": 0,
+     "sab": 0,
+     "car": -2
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Hobgoblin": {
+   "name": "Hobgoblin",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": 2,
+     "int": 0,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Morcego)": {
+   "name": "Moreau (Morcego)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Raposa)": {
+   "name": "Moreau (Raposa)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Tabrachi": {
+   "name": "Tabrachi",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": 0,
+     "con": 2,
+     "int": 0,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Urso)": {
+   "name": "Moreau (Urso)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 1,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Gato)": {
+   "name": "Moreau (Gato)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Crocodilo)": {
+   "name": "Moreau (Crocodilo)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 1,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Voracis": {
+   "name": "Voracis",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 2,
+     "con": 1,
+     "int": -1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Coelho)": {
+   "name": "Moreau (Coelho)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Velocis": {
+   "name": "Velocis",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 2,
+     "con": 0,
+     "int": -1,
+     "sab": 1,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Serpente)": {
+   "name": "Moreau (Serpente)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Bugbear": {
+   "name": "Bugbear",
+   "system": {
+    "atributos": {
+     "for": 2,
+     "des": 1,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Finntroll": {
+   "name": "Finntroll",
+   "system": {
+    "atributos": {
+     "for": -1,
+     "des": 0,
+     "con": 1,
+     "int": 2,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Coruja)": {
+   "name": "Moreau (Coruja)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 1,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Búfalo)": {
+   "name": "Moreau (Búfalo)",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Gnoll": {
+   "name": "Gnoll",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 2,
+     "int": -1,
+     "sab": 1,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Ogro": {
+   "name": "Ogro",
+   "system": {
+    "atributos": {
+     "for": 3,
+     "des": 0,
+     "con": 2,
+     "int": -1,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Soterrado": {
+   "name": "Soterrado",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": -1,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em três atributos diferentes (exceto Constituição)"
+    }
+   },
+   "flags": {}
+  },
+  "Minauro": {
+   "name": "Minauro",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Nagah (macho)": {
+   "name": "Nagah (macho)",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": 1,
+     "con": 1,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Lobo)": {
+   "name": "Moreau (Lobo)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Moreau (Leão)": {
+   "name": "Moreau (Leão)",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab",
+      "car"
+     ],
+     "description": "+1 em dois atributos"
+    }
+   },
+   "flags": {}
+  },
+  "Kappa": {
+   "name": "Kappa",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 2,
+     "con": 1,
+     "int": 0,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Harpia": {
+   "name": "Harpia",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 2,
+     "con": 0,
+     "int": -1,
+     "sab": 0,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Ceratops": {
+   "name": "Ceratops",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": -1,
+     "con": 2,
+     "int": -1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Orc": {
+   "name": "Orc",
+   "system": {
+    "atributos": {
+     "for": 2,
+     "des": 0,
+     "con": 1,
+     "int": -1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Centauro": {
+   "name": "Centauro",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": 0,
+     "con": 0,
+     "int": -1,
+     "sab": 2,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Golem Desperto": {
+   "name": "Golem Desperto",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": -1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Trog Anão": {
+   "name": "Trog Anão",
+   "system": {
+    "atributos": {
+     "for": 1,
+     "des": -1,
+     "con": 2,
+     "int": -1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Yidishan": {
+   "name": "Yidishan",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": -2
+    },
+    "atributosDinamicos": {
+     "value": [
+      "for",
+      "des",
+      "con",
+      "int",
+      "sab"
+     ],
+     "description": "+1 em três atributos diferentes (exceto Carisma)"
+    }
+   },
+   "flags": {}
+  },
+  "Elfo-do-Mar": {
+   "name": "Elfo-do-Mar",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 2,
+     "con": 1,
+     "int": -1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Meio-Orc": {
+   "name": "Meio-Orc",
+   "system": {
+    "atributos": {
+     "for": 2,
+     "des": 0,
+     "con": 0,
+     "int": 0,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [
+      "des",
+      "con",
+      "int",
+      "sab"
+     ],
+     "description": "+1 em outro atributo (exceto Carisma)"
+    }
+   },
+   "flags": {}
+  },
+  "Nezumi": {
+   "name": "Nezumi",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 1,
+     "con": 2,
+     "int": -1,
+     "sab": 0,
+     "car": 0
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  },
+  "Nagah (fêmea)": {
+   "name": "Nagah (fêmea)",
+   "system": {
+    "atributos": {
+     "for": 0,
+     "des": 0,
+     "con": 0,
+     "int": 1,
+     "sab": 1,
+     "car": 1
+    },
+    "atributosDinamicos": {
+     "value": [],
+     "description": "Sem atributos à escolha"
+    }
+   },
+   "flags": {}
+  }
+ },
+ "classes": {
+  "Frade": {
+   "name": "Frade",
+   "system": {
+    "pericias": {
+     "inatas": "Religião (Sab) e Vontade (Sab), mais 4 a sua escolha entre Adestramento (Car), Atuação (Car), Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Misticismo (Int), Ofício (Int), Percepção (Sab) e Nobreza (Int).",
+     "numero": 4
+    },
+    "pvPorNivel": 3,
+    "pmPorNivel": 6
+   }
+  },
+  "Duelista": {
+   "name": "Duelista",
+   "system": {
+    "pericias": {
+     "inatas": "Luta (For) ou Pontaria (Des) e Reflexos (Des), mais 2 a sua escolha entre Acrobacia (Des), Atletismo (For), Atuação (Car), Diplomacia (Car), Fortitude (Con), Iniciativa (Des), Intimidação (Car), Luta (For), Ofício (Int), Percepção (Sab), Pilotagem (Des) e Pontaria (Des).",
+     "numero": 2
+    },
+    "pvPorNivel": 4,
+    "pmPorNivel": 3
+   }
+  },
+  "Santo": {
+   "name": "Santo",
+   "system": {
+    "pericias": {
+     "inatas": "Religião (Sab) e Vontade (Sab), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intuição (Sab), Luta (For), Ofício (Int) e Percepção (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 5,
+    "pmPorNivel": 4
+   }
+  },
+  "Necromante": {
+   "name": "Necromante",
+   "system": {
+    "pericias": {
+     "inatas": "Misticismo (Int) e Vontade (Sab), mais 2 a sua escolha entre Conhecimento (Int), Cura (Sab), Diplomacia (Car), Enganação (Car), Fortitude (Con), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 2,
+    "pmPorNivel": 6
+   }
+  },
+  "Treinador": {
+   "name": "Treinador",
+   "system": {
+    "pericias": {
+     "inatas": "Adestramento (Car) e Vontade (Sab), mais 4 a sua escolha entre Atletismo (For), Cavalgar (Des), Diplomacia (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Luta (For), Ofício (Int), Percepção (Sab), Pontaria (Des), Reflexos (Des), Religião (Sab) e Sobrevivência (Sab).",
+     "numero": 4
+    },
+    "pvPorNivel": 3,
+    "pmPorNivel": 4
+   }
+  },
+  "Vassalo": {
+   "name": "Vassalo",
+   "system": {
+    "pericias": {
+     "inatas": "Fortitude (Con) e Luta (For), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Diplomacia (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Nobreza (Int), Percepção (Sab) e Vontade (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 5,
+    "pmPorNivel": 3
+   }
+  },
+  "Inovador": {
+   "name": "Inovador",
+   "system": {
+    "pericias": {
+     "inatas": "Luta (For) ou Pontaria (Des) e Acrobacia (Des), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Conhecimento (Int), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intimidação (Car), Investigação (Int), Luta (For), Ofício (Int), Pontaria (Des) e Reflexos (Des).",
+     "numero": 2
+    },
+    "pvPorNivel": 5,
+    "pmPorNivel": 3
+   }
+  },
+  "Ventanista": {
+   "name": "Ventanista",
+   "system": {
+    "pericias": {
+     "inatas": "Ladinagem (Des) e Reflexos (Des), mais 8 a sua escolha entre Acrobacia (Des), Atletismo (For), Atuação (Car), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Jogatina (Car), Nobreza (Int), Ofício (Int), Percepção (Sab) e Pilotagem (Des).",
+     "numero": 8
+    },
+    "pvPorNivel": 3,
+    "pmPorNivel": 4
+   }
+  },
+  "Alquimista": {
+   "name": "Alquimista",
+   "system": {
+    "pericias": {
+     "inatas": "Ofício (alquimista) e Vontade (Sab), mais 4 a sua escolha entre Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Iniciativa (Des), Investigação (Int), Luta (For), Misticismo (Int), Ofício (Int), Pilotagem (Des), Percepção (Sab) e Pontaria (Des).",
+     "numero": 4
+    },
+    "pvPorNivel": 3,
+    "pmPorNivel": 4
+   }
+  },
+  "Magimarcialista": {
+   "name": "Magimarcialista",
+   "system": {
+    "pericias": {
+     "inatas": "Atuação (Car) e Luta (For), mais 6 a sua escolha entre Acrobacia (Des), Atletismo (For), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Jogatina (Car), Misticismo (Int) e Reflexos (Des).",
+     "numero": 6
+    },
+    "pvPorNivel": 4,
+    "pmPorNivel": 4
+   }
+  },
+  "Atleta": {
+   "name": "Atleta",
+   "system": {
+    "pericias": {
+     "inatas": "Atletismo (For) e Luta (For), mais 4 a sua escolha entre Acrobacia (Des), Adestramento (Car), Cavalgar (Des), Cura (Sab), Fortitude (Con), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pilotagem (Des), Pontaria (Des) e Reflexos (Des).",
+     "numero": 4
+    },
+    "pvPorNivel": 5,
+    "pmPorNivel": 3
+   }
+  },
+  "Machado de Pedra": {
+   "name": "Machado de Pedra",
+   "system": {
+    "pericias": {
+     "inatas": "Fortitude (Con) e Luta (For), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pontaria (Des), Sobrevivência (Sab) e Vontade (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 6,
+    "pmPorNivel": 3
+   }
+  },
+  "Burguês": {
+   "name": "Burguês",
+   "system": {
+    "pericias": {
+     "inatas": "Diplomacia (Car) e Vontade (Sab), mais 6 a sua escolha entre Adestramento (Car), Atuação (Car), Cavalgar (Des), Conhecimento (Int), Enganação (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Jogatina (Car), Luta (For), Nobreza (Int), Ofício (Int), Percepção (Sab) e Pontaria (Des).",
+     "numero": 6
+    },
+    "pvPorNivel": 3,
+    "pmPorNivel": 4
+   }
+  },
+  "Usurpador": {
+   "name": "Usurpador",
+   "system": {
+    "pericias": {
+     "inatas": "Enganação (Car) e Vontade (Sab), mais 2 a sua escolha entre Atuação (Car), Conhecimento (Int), Cura (Sab), Diplomacia (Car), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Misticismo (Int), Nobreza (Int), Ofício (Int), Percepção (Sab), Reflexos (Des) e Religião (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 4,
+    "pmPorNivel": 5
+   }
+  },
+  "Seteiro": {
+   "name": "Seteiro",
+   "system": {
+    "pericias": {
+     "inatas": "Pontaria (Des) e Sobrevivência (Sab), mais 6 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Cura (Sab), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Investigação (Int), Luta (For), Ofício (Int), Percepção (Sab) e Reflexos (Des).",
+     "numero": 6
+    },
+    "pvPorNivel": 4,
+    "pmPorNivel": 4
+   }
+  },
+  "Ermitão": {
+   "name": "Ermitão",
+   "system": {
+    "pericias": {
+     "inatas": "Sobrevivência (Sab) e Vontade (Sab), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Conhecimento (Int), Cura (Sab), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Ofício (Int), Percepção (Sab) e Religião (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 3,
+    "pmPorNivel": 4
+   }
+  },
+  "Lutador": {
+   "name": "Lutador",
+   "system": {
+    "pericias": {
+     "inatas": "Fortitude (Con) e Luta (For), mais 4 a sua escolha entre Acrobacia (Des), Adestramento (Car), Atletismo (For), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pontaria (Des) e Reflexos (Des).",
+     "numero": 4
+    },
+    "pvPorNivel": 5,
+    "pmPorNivel": 3
+   }
+  },
+  "Arcanista": {
+   "name": "Arcanista",
+   "system": {
+    "pericias": {
+     "inatas": "Misticismo (Int) e Vontade (Sab), mais 2 a sua escolha entre Conhecimento (Int), Diplomacia (Car), Enganação (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 2,
+    "pmPorNivel": 6
+   }
+  },
+  "Ladino": {
+   "name": "Ladino",
+   "system": {
+    "pericias": {
+     "inatas": "Ladinagem (Des) e Reflexos (Des), mais 8 a sua escolha entre Acrobacia (Des), Atletismo (For), Atuação (Car), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Jogatina (Car), Luta (For), Ofício (Int), Percepção (Sab), Pilotagem (Des) e Pontaria (Des).",
+     "numero": 8
+    },
+    "pvPorNivel": 3,
+    "pmPorNivel": 4
+   }
+  },
+  "Caçador": {
+   "name": "Caçador",
+   "system": {
+    "pericias": {
+     "numero": 6,
+     "inatas": "Luta (For) ou Pontaria (Des), Sobre- vivência (Sab), mais 6 a sua escolha entre Adestra- mento (Car), Atletismo (For), Cavalgar (Des), Cura (Sab), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Investigação (Int), Luta (For), Ofício (Int), Percepção (Sab), Pontaria (Des) e Reflexos (Des)."
+    },
+    "pvPorNivel": 4,
+    "pmPorNivel": 4
+   }
+  },
+  "Nobre": {
+   "name": "Nobre",
+   "system": {
+    "pericias": {
+     "inatas": "Diplomacia (Car) ou Intimidação (Car), Vontade (Sab), mais 4 a sua escolha entre Adestramento (Car), Atuação (Car), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investiga- ção (Int), Jogatina (Car), Luta (For), Nobreza (Int), Ofício (Int), Percepção (Sab) e Pontaria (Des).",
+     "numero": 4
+    },
+    "pvPorNivel": 4,
+    "pmPorNivel": 4
+   }
+  },
+  "Guerreiro": {
+   "name": "Guerreiro",
+   "system": {
+    "pericias": {
+     "inatas": "Luta (For) ou Pontaria (Des), Fortitude (Con), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Guerra (Int), Iniciativa (Des), Intimidação (Car), Luta (For), Ofício (Int), Percepção (Sab), Pontaria (Des) e Reflexos (Des).",
+     "numero": 2
+    },
+    "pvPorNivel": 5,
+    "pmPorNivel": 3
+   }
+  },
+  "Cavaleiro": {
+   "name": "Cavaleiro",
+   "system": {
+    "pericias": {
+     "inatas": "Fortitude (Con) e Luta (For), mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Diplomacia (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Nobreza (Int), Percepção (Sab) e Vontade (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 5,
+    "pmPorNivel": 3
+   }
+  },
+  "Bardo": {
+   "name": "Bardo",
+   "system": {
+    "pericias": {
+     "numero": 6,
+     "inatas": "Atuação (Car) e Reflexos (Des) mais 6 a sua escolha entre Acrobacia (Des), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intuição (Sab), Investigação (Int), Jogatina (Car), Ladinagem (Des), Luta (For), Misticismo (Int), Nobreza (Int), Percepção (Sab), Pontaria (Des) e Vontade (Sab)."
+    },
+    "pvPorNivel": 3,
+    "pmPorNivel": 4
+   }
+  },
+  "Clérigo": {
+   "name": "Clérigo",
+   "system": {
+    "pericias": {
+     "inatas": "Religião (Sab) e Vontade (Sab), mais 2 a sua escolha entre Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 4,
+    "pmPorNivel": 5
+   }
+  },
+  "Bucaneiro": {
+   "name": "Bucaneiro",
+   "system": {
+    "pericias": {
+     "numero": 4,
+     "inatas": "Luta (For) ou Pontaria (Des), Re- flexos (Des), mais 4 a sua escolha entre Acrobacia (Des), Atletismo (For), Atuação (Car), Enganação (Car), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Jogatina (Car), Luta (For), Ofício (Int), Percepção (Sab), Pilotagem (Des) e Pontaria (Des)."
+    },
+    "pvPorNivel": 4,
+    "pmPorNivel": 3
+   }
+  },
+  "Inventor": {
+   "name": "Inventor",
+   "system": {
+    "pericias": {
+     "inatas": "Ofício (Int) e Vontade (Sab), mais 4 a sua escolha entre Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Iniciativa (Des), Investigação (Int), Luta (For), Misticismo (Int), Ofício (Int), Pilotagem (Des), Percepção (Sab) e Pontaria (Des).",
+     "numero": 4
+    },
+    "pvPorNivel": 3,
+    "pmPorNivel": 4
+   }
+  },
+  "Druida": {
+   "name": "Druida",
+   "system": {
+    "pericias": {
+     "inatas": "Sobrevivência (Sab) e Vontade (Sab), mais 4 a sua escolha entre Adestramento (Car) Atletismo (For), Cavalgar (Des), Conhecimento (Int), Cura (Sab), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Ofício (Int), Percepção (Sab) e Religião (Sab).",
+     "numero": 4
+    },
+    "pvPorNivel": 4,
+    "pmPorNivel": 4
+   }
+  },
+  "Bárbaro": {
+   "name": "Bárbaro",
+   "system": {
+    "pericias": {
+     "inatas": "Fortitude (Con) e Luta (For), mais 4 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pontaria (Des), Sobrevivência (Sab) e Vontade (Sab).",
+     "numero": 4
+    },
+    "pvPorNivel": 6,
+    "pmPorNivel": 3
+   }
+  },
+  "Paladino": {
+   "name": "Paladino",
+   "system": {
+    "pericias": {
+     "inatas": "Luta (For) e Vontade (Sab) mais 2 a sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Cura (Sab), Diplomacia (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intuição (Sab), Nobreza (Int), Percepção (Sab) e Religião (Sab).",
+     "numero": 2
+    },
+    "pvPorNivel": 5,
+    "pmPorNivel": 3
+   }
+  }
+ }
+}
