@@ -67,6 +67,21 @@ export class AssistenteCriacao extends HandlebarsApplicationMixin(ApplicationV2)
 		options.parts = ["nav", this.etapa, "rodape"];
 	}
 
+	/**
+	 * O ApplicationV2 não tira da janela as partes que deixaram de ser renderizadas: sem isto, a tela da etapa
+	 * anterior continuava lá e a nova era acrescentada depois do rodapé, tudo sobreposto.
+	 * @override
+	 */
+	_replaceHTML(result, content, options) {
+		for (const el of content.querySelectorAll(":scope > [data-application-part]")) {
+			if (!options.parts.includes(el.dataset.applicationPart)) el.remove();
+		}
+		super._replaceHTML(result, content, options);
+		// a etapa nova entra no fim; o rodapé volta para depois dela (só o rodapé se move, para não perder a rolagem)
+		const rodape = content.querySelector(':scope > [data-application-part="rodape"]');
+		if (rodape && rodape !== content.lastElementChild) content.append(rodape);
+	}
+
 	get regras() {
 		return regrasDaMesa();
 	}

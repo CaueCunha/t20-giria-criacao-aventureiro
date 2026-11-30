@@ -1,13 +1,25 @@
 /* T20 Giria - Criação de Aventureiro */
 .giria-criacao .window-content {
 	display: grid;
-	grid-template-columns: 180px 1fr;
-	grid-template-rows: 1fr auto;
+	grid-template-columns: 180px minmax(0, 1fr);
+	grid-template-rows: minmax(0, 1fr) auto;
+	grid-template-areas:
+		"nav conteudo"
+		"nav rodape";
 	gap: 0 12px;
 	padding: 0;
+	overflow: hidden;
+}
+/* a janela é o contêiner: uma regra @container não alcança o próprio elemento contêiner */
+.giria-criacao.application {
+	container-type: inline-size;
+}
+.giria-criacao .window-content > * {
+	min-width: 0;
+	min-height: 0;
 }
 .giria-criacao .etapas {
-	grid-row: 1 / span 2;
+	grid-area: nav;
 	display: flex;
 	flex-direction: column;
 	gap: 4px;
@@ -16,6 +28,10 @@
 }
 .giria-criacao .etapa {
 	display: flex;
+	flex: none;
+	width: 100%;
+	height: auto;
+	min-height: 32px;
 	align-items: center;
 	gap: 8px;
 	text-align: left;
@@ -39,15 +55,27 @@
 	color: #c9741a;
 }
 .giria-criacao .conteudo {
-	padding: 12px 12px 0 0;
+	grid-area: conteudo;
+	padding: 12px 12px 12px 0;
 	overflow-y: auto;
 	min-height: 0;
 }
 .giria-criacao .duas-colunas {
 	display: grid;
-	grid-template-columns: 260px 1fr;
+	grid-template-columns: minmax(200px, 260px) minmax(0, 1fr);
+	grid-template-rows: minmax(0, 1fr);
 	gap: 12px;
 	overflow: hidden;
+	padding-bottom: 0;
+}
+.giria-criacao .descricao img {
+	max-width: 100%;
+	height: auto;
+}
+.giria-criacao .descricao table {
+	display: block;
+	max-width: 100%;
+	overflow-x: auto;
 }
 .giria-criacao .duas-colunas .lista,
 .giria-criacao .duas-colunas .detalhe {
@@ -88,14 +116,25 @@
 }
 .giria-criacao .grade-atributos {
 	display: grid;
-	grid-template-columns: repeat(3, minmax(0, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
 	gap: 8px 12px;
 	margin: 8px 0;
 }
 .giria-criacao .grade-atributos label {
 	display: flex;
 	flex-direction: column;
+	align-items: stretch;
 	gap: 2px;
+	min-width: 0;
+}
+.giria-criacao .grade-atributos select {
+	width: 100%;
+	min-width: 0;
+}
+.giria-criacao .linha label {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
 }
 .giria-criacao .linha {
 	display: flex;
@@ -105,13 +144,19 @@
 	margin: 8px 0;
 }
 .giria-criacao .tabela-atributos {
+	width: 100%;
 	max-width: 420px;
 	margin-top: 12px;
 }
 .giria-criacao .quadro {
 	display: grid;
-	grid-template-columns: max-content 1fr;
+	grid-template-columns: minmax(auto, max-content) minmax(0, 1fr);
 	gap: 4px 12px;
+	margin: 8px 0;
+}
+.giria-criacao .quadro dd {
+	margin: 0;
+	overflow-wrap: anywhere;
 }
 .giria-criacao .quadro dt {
 	font-weight: bold;
@@ -129,8 +174,9 @@
 	margin-bottom: 12px;
 }
 .giria-criacao .rodape {
-	grid-column: 2;
+	grid-area: rodape;
 	display: flex;
+	flex-wrap: wrap;
 	justify-content: space-between;
 	align-items: flex-end;
 	gap: 12px;
@@ -146,14 +192,56 @@
 .giria-criacao .aviso {
 	opacity: 0.85;
 }
+.giria-criacao .rodape .mensagens {
+	flex: 1 1 240px;
+	min-width: 0;
+}
 .giria-criacao .botoes {
 	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
 	gap: 6px;
+	flex: 0 1 auto;
+	margin-left: auto;
+}
+.giria-criacao .botoes button {
 	flex: none;
+	width: auto;
+	white-space: nowrap;
 }
 .giria-criacao .botoes .principal {
 	background: #6b1d17;
 	color: #fff;
+}
+
+/* Janela estreita: etapas viram uma faixa no topo e as listas ficam acima do detalhe. */
+@container (max-width: 640px) {
+	.giria-criacao .window-content {
+		grid-template-columns: minmax(0, 1fr);
+		grid-template-rows: auto minmax(0, 1fr) auto;
+		grid-template-areas: "nav" "conteudo" "rodape";
+	}
+	.giria-criacao .etapas {
+		flex-direction: row;
+		overflow-x: auto;
+		border-right: none;
+		border-bottom: 1px solid var(--color-border, #7a7971);
+		padding: 8px;
+	}
+	.giria-criacao .etapa {
+		width: auto;
+	}
+	.giria-criacao .etapa:not(.ativa) .nome {
+		display: none;
+	}
+	.giria-criacao .conteudo,
+	.giria-criacao .rodape {
+		padding-left: 12px;
+	}
+	.giria-criacao .duas-colunas {
+		grid-template-columns: minmax(0, 1fr);
+		grid-template-rows: minmax(120px, 40%) minmax(0, 1fr);
+	}
 }
 .giria-criacao-abrir {
 	flex: 1 0 100%;
